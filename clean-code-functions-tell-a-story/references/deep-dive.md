@@ -1,7 +1,3 @@
----
-name: clean-code-functions-do-one-thing
-description: Functions should do one thing and do it well. Test with two methods - cannot divide into labeled sections, cannot extract with a meaningful non-restatement name. One responsibility = one reason to change.
----
 
 # Clean Code Functions: Do One Thing
 

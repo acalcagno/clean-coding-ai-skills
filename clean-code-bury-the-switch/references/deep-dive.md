@@ -1,7 +1,3 @@
----
-name: clean-code-functions-switch-statements
-description: Switch statements do N things, violating clean function principles. Bury them in factories and use polymorphism. The switch creates objects once; after that, polymorphism handles dispatch.
----
 
 # Clean Code Functions: Switch Statements
 
