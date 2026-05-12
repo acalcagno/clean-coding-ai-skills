@@ -1,7 +1,3 @@
----
-name: clean-code-functions-abstraction-levels
-description: Functions should maintain consistent abstraction levels. Like a company hierarchy - CEO, managers, specialists - code should read as a top-down narrative descending one layer at a time. Each function is a "TO paragraph".
----
 
 # Clean Code Functions: Levels of Abstraction
 

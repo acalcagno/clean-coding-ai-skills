@@ -1,7 +1,3 @@
----
-name: clean-code-functions-short
-description: Functions should be small - ideally 5-10 lines. Extract logic into well-named helper functions. Blocks inside if/else/while should be one line. Short functions tell a story without demanding mental effort.
----
 
 # Clean Code Functions: Short
 
